@@ -1,4 +1,4 @@
-- 👋 Hello myself Siddhi 
+- 👋 Hello myself Siddhi Agrawal 
 - Btech Student || Exploring Data Engineering
 - Building projects & Learning in public 
 - I’m looking to colllaborate on internship 
