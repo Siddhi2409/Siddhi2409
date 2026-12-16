@@ -1,7 +1,7 @@
 - 👋 Hello myself Siddhi
 - Btech Student || Exploring Data Science 
 - Building projects,Learning in public & trying to upskill everyday 
-- I’m looking to colllaborate on internship 
+- I’m looking to collaborate on internship 
 - 📫 How to reach me asiddhi390@gmail.com
 
 
