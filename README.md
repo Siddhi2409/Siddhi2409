@@ -1,5 +1,5 @@
 - 👋 Hello myself Siddhi Agrawal 
-- Btech Student || Exploring Data Science 
+- Btech Student||Exploring Data Science 
 - Building projects,Learning in public & trying to upskill everydayy
 - I’m looking to collaborate on internshipp 
 - 📫 How to reach me asiddhi390@gmail.com
